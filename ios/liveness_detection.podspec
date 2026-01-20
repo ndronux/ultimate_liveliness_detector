@@ -12,6 +12,7 @@ Uses ML Kit for face detection on Android. iOS implementation is a stub.
   s.source           = { :path => '.' }
   s.source_files     = 'Classes/**/*'
   s.dependency 'Flutter'
+  s.dependency 'GoogleMLKit/FaceDetection', '~> 3.2.0'
   s.platform         = :ios, '12.0'
 
   s.pod_target_xcconfig = { 'DEFINES_MODULE' => 'YES', 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'i386' }
