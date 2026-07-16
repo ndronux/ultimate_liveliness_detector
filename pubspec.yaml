@@ -2,8 +2,7 @@ name: ultimate_liveliness_detector
 description: A Flutter plugin for face liveness detection with configurable tasks (Smile, Blink, Motion). Uses ML Kit for face detection.
 version: 1.0.0
 
-# Keep as private package for now
-publish_to: 'none'
+repository: https://github.com/ndronux/ultimate_liveliness_detector
 
 environment:
   sdk: ^3.9.2

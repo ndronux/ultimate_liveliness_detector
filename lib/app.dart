@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'screens/emotion_detection_page.dart';
+import 'src/screens/emotion_detection_page.dart';
+
 
 /// The main application widget with theme configuration
 class EmotionDetectionApp extends StatelessWidget {

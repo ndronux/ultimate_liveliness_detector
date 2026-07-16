@@ -219,10 +219,6 @@ class _LivenessDetectionState extends State<LivenessDetection> {
     }
   }
 
-  void _handleCancel() {
-    _stopDetection();
-    widget.config.onCancel?.call();
-  }
 
   void _showError(String message) {
     ScaffoldMessenger.of(context).showSnackBar(

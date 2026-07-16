@@ -8,7 +8,6 @@ import '../models/task_model.dart';
 import '../services/emotion_detection_service.dart';
 import '../widgets/face_status_badge.dart';
 import '../widgets/task_instruction_card.dart';
-import '../widgets/task_list_item.dart';
 import 'success_screen.dart';
 
 /// Main emotion detection page with camera preview and task management
@@ -339,48 +338,6 @@ class _EmotionDetectionPageState extends State<EmotionDetectionPage> {
     );
   }
 
-  Widget _buildBottomTaskList(BuildContext context) {
-    return Positioned(
-      bottom: 0,
-      left: 0,
-      right: 0,
-      child: Container(
-        padding: EdgeInsets.only(
-          left: 20,
-          right: 20,
-          top: 20,
-          bottom: MediaQuery.of(context).padding.bottom + 20,
-        ),
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            begin: Alignment.topCenter,
-            end: Alignment.bottomCenter,
-            colors: [Colors.transparent, Colors.black.withOpacity(0.8)],
-          ),
-        ),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            ...tasks.asMap().entries.map((entry) {
-              return TaskListItem(task: entry.value, index: entry.key);
-            }).toList(),
-            const SizedBox(height: 12),
-            ElevatedButton.icon(
-              onPressed: _stopDetection,
-              icon: const Icon(Icons.stop),
-              label: const Text('Cancel'),
-              style: ElevatedButton.styleFrom(
-                backgroundColor: Colors.red,
-                foregroundColor: Colors.white,
-                padding: const EdgeInsets.symmetric(vertical: 16),
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
 
   Widget _buildStartButton() {
     return Positioned(
