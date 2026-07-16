@@ -1,4 +1,4 @@
-# Liveness Detection
+# Ultimate Liveliness Detector
 
 A Flutter package for face liveness detection with configurable tasks (Smile, Blink, Motion).
 
@@ -17,17 +17,13 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  liveness_detection:
-    path: ../liveness_detection  # Local path
-    # OR from git:
-    # git:
-    #   url: https://github.com/Maringmei/live_check.git
+  ultimate_liveliness_detector: ^1.0.0
 ```
 
 ## Usage
 
 ```dart
-import 'package:liveness_detection/liveness_detection.dart';
+import 'package:ultimate_liveliness_detector/liveness_detection.dart';
 
 // Navigate to the liveness detection screen
 Navigator.push(
